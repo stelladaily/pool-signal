@@ -75,3 +75,14 @@ via the Worker build: `node build-worker.mjs` outputs `dist/server/index.js`.
 Its credentialless preview can fall back to a timestamped GeckoTerminal
 snapshot if live public upstream access fails. The active CoinGecko-key
 deployment never falls back to that snapshot for an API verification.
+
+
+## Live demo and walkthrough
+
+[Open Pool Signal – public app](https://xsis-pool-signal.xsis-4147.chatgpt.site). The hosted dashboard runs on the CoinGecko Onchain API and does not need a wallet.
+
+These two GIFs illustrate the live flow using timestamped data from the deployed app.
+
+![Trending sample and real volume-versus-reserves example](trending-flow.gif)
+
+![Exact mint search and CSV export workflow](pool-compare-flow.gif)
