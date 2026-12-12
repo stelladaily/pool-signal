@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Pool Signal | Solana Liquidity Lens</title><link rel="stylesheet" href="/style.css"><script type="module" src="/app.mjs"></script></head>
+<body>
+<header class="shell nav"><a class="brand" href="/"><span class="mark" aria-hidden="true">≋</span> POOL SIGNAL</a><span class="net"><i></i> SOLANA MAINNET</span></header>
+<main class="shell">
+<section class="hero"><span class="eyebrow">ONCHAIN INTELLIGENCE / 01</span><h1>Volume is loud.<br><em>Liquidity tells the story.</em></h1><p>Compare the trading activity and liquidity reserves behind trending Solana pools. See whether the activity is spread across the sample or concentrated in just a few pools.</p></section>
+<section aria-label="Pool controls" class="control"><form id="search"><label for="q" class="sr">Token or pool</label><input id="q" maxlength="64" placeholder="Search symbol, mint, or pool address"><button>Search</button></form><button id="reset" class="quiet">Trending pools</button><button id="export" class="quiet" disabled>Export CSV</button></section>
+<div class="data-line"><div class="status" id="status" role="status">Loading Solana pools…</div><a id="data-credit" href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">Powered by CoinGecko API</a></div>
+<section class="stats" id="stats" aria-label="Sample summary"></section>
+<section class="board" aria-labelledby="boardtitle">
+<div class="boardtop"><div><span class="eyebrow">MARKET SAMPLE</span><h2 id="boardtitle">Pool comparison</h2></div><label class="sort">Sort by <select id="sort"><option value="vol24">24h volume</option><option value="liq">Liquidity reserves</option><option value="surge">Hourly acceleration</option><option value="turn">Volume / reserves</option></select></label></div>
+<div class="table-wrap" tabindex="0" aria-label="Pool results, scroll horizontally to view more columns"><table><thead><tr><th>Pool / DEX</th><th>24h volume</th><th>Liquidity</th><th>Volume / liq.</th><th>1h pace</th><th>24h price</th></tr></thead><tbody id="rows"></tbody></table></div>
+</section>
+<section class="notes" aria-labelledby="method"><h2 id="method">How to read this</h2><div><p><strong>Concentration.</strong> The three largest pools’ share of known 24h volume in the returned sample. Not a share of all Solana trading.</p><p><strong>Thin reserves.</strong> Pools with less than $50,000 in reported reserves. Total reserves aren’t executable depth or a slippage estimate.</p><p><strong>Hourly pace.</strong> Last hour’s volume divided by the previous 23-hour hourly average. A pace of 3× or more is flagged; missing or zero baselines are blank. Unusual activity is not evidence of manipulation.</p></div></section>
+</main>
+<footer class="shell foot"><span>READ-ONLY • NO WALLET CONNECTION • NO TRADE EXECUTION</span><a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener noreferrer">Data powered by CoinGecko</a></footer>
+</body></html>
